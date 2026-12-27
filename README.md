@@ -62,3 +62,4 @@ Turn off autocommit before you touch anything real, and set it that way in the c
 Toad Edge is a trademark of Quest Software. PostgreSQL is a registered trademark of the PostgreSQL Global Development Group. This page is an independent interview-style writeup and is not affiliated with or endorsed by Quest Software.
 
 <!-- m:4af2452d06 -->
+
